@@ -16,7 +16,7 @@ const TopDoctors = () => {
 
       <div className="w-full grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 pt-5 px-3 sm:px-0">
         {doctors.slice(0, 10).map((item, index) => (
-          <div onClick={()=>navigate(`/doctor/${item.id}`)}
+          <div onClick={()=>{navigate(`/appointment/${item._id}`); scrollTo(0,0)}}
             key={index}
             className="border border-blue-200 rounded-xl overflow-hidden cursor-pointer hover:-translate-y-2 hover:shadow-lg transition-all duration-300"
           >
